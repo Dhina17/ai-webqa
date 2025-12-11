@@ -1,0 +1,7 @@
+langchain
+langchain-community
+bs4
+chromadb
+unstructured
+playwright
+beautifulsoup4
